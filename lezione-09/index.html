@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Analisi 1 — Lezione 09: integrazione di funzioni razionali fratte mediante divisione, fattorizzazione, fratti semplici e integrazione degli addendi." />
+    <meta name="theme-color" content="#822433" />
+    <title>Analisi 1 · Integrazione di funzioni razionali fratte</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="lesson-09-page">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="../" aria-label="Analisi 1, home del corso">
+          <span class="brand-mark" aria-hidden="true">Σ</span>
+          <span><strong>Analisi 1</strong><small>Sapienza · Analisi 1</small></span>
+        </a>
+        <div class="header-meta"><a class="book-link" href="#procedura">Procedura</a><span class="eyebrow">A.A. 2026/27</span></div>
+      </div>
+    </header>
+
+    <main id="contenuto">
+      <section class="hero section-shell" id="top">
+        <div class="hero-copy">
+          <p class="kicker"><span class="kicker-dot"></span> Lezione 09 · esercitazione</p>
+          <h1>Integrazione<br /><em>di funzioni razionali.</em></h1>
+          <p class="lesson-meta"><strong>Lezione del 4 dicembre 2026</strong><br />Prof.ssa Anna Livia Croella</p>
+          <p class="hero-lede">L’integrazione di una funzione razionale fratta si riconduce a una sequenza determinata di trasformazioni algebriche: riduzione, fattorizzazione, scomposizione e integrazione dei singoli addendi.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#procedura">Parti dalla procedura <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="" download>Scarica la LIM <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Procedura per l'integrazione di funzioni razionali">
+          <div class="hero-card-top"><span class="status-dot"></span><span>Procedura in quattro fasi</span><span class="hero-card-number">09 / 14</span></div>
+          <div class="hero-equation rational-equation" aria-hidden="true"><span>∫ <span class="frac"><span class="frac-num">N(x)</span><span class="frac-den">D(x)</span></span> dx</span><span>divisione → fratti semplici → primitive</span></div>
+          <div class="topic-grid">
+            <span><b>00</b> Divisione preliminare</span><span><b>01</b> Fattorizzazione</span>
+            <span><b>02</b> Coefficienti dei fratti</span><span><b>03</b> Integrazione degli addendi</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-map section-shell" aria-labelledby="percorso-title">
+        <div class="section-heading compact-heading">
+          <div><p class="kicker">Il percorso</p><h2 id="percorso-title">Dalla frazione alla primitiva.</h2></div>
+          <p class="heading-note">La procedura separa il problema algebrico dalla successiva integrazione dei termini elementari.</p>
+        </div>
+        <div class="lesson-rail" aria-label="Lezioni del corso">
+          <a class="lesson-step" href="../"><span>01</span><strong>Funzioni</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-02/"><span>02</span><strong>Limiti</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-03/"><span>03</span><strong>Equivalenze</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-04/"><span>04</span><strong>Serie</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-05/"><span>05</span><strong>Landau</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-06/"><span>06</span><strong>Derivate</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-07/"><span>07</span><strong>Punti critici</strong><small>precedente</small></a>
+          <a class="lesson-step" href="../lezione-08/"><span>08</span><strong>Studio di funzione</strong><small>precedente</small></a>
+          <a class="lesson-step active" href="#procedura"><span>09</span><strong>Funzioni razionali</strong><small>in corso</small></a>
+        </div>
+      </section>
+
+      <section class="section-shell procedure-section" id="procedura" aria-labelledby="procedura-title">
+        <div class="section-heading">
+          <div><p class="kicker">Schema operativo</p><h2 id="procedura-title">Quattro fasi, in ordine.</h2></div>
+          <p class="heading-note">Sia <span class="math"><span class="frac"><span class="frac-num">N(x)</span><span class="frac-den">D(x)</span></span></span> una funzione razionale con <span class="math">D(x)≠0</span>. Prima di integrare, rendere la frazione adatta alla scomposizione.</p>
+        </div>
+        <div class="procedure-grid">
+          <article class="procedure-card accent-red"><span class="card-index">00 · RIDUZIONE</span><h3>Divisione preliminare</h3><p>Se <span class="math">deg N &gt; deg D</span>, dividere i polinomi e scrivere <span class="math"><span class="frac"><span class="frac-num">N</span><span class="frac-den">D</span></span>=Q+<span class="frac"><span class="frac-num">R</span><span class="frac-den">D</span></span></span>, con <span class="math">deg R&lt;deg D</span>. Il quoziente si integra separatamente.</p><div class="card-tag">frazione propria + polinomio</div></article>
+          <article class="procedure-card accent-gold"><span class="card-index">01 · DENOMINATORE</span><h3>Fattorizzazione</h3><p>Fattorizzare <span class="math">D(x)</span> in fattori lineari e fattori quadratici irriducibili su <span class="math">ℝ</span>; per i quadratici irriducibili il discriminante è negativo.</p><div class="card-tag">fattori distinti o ripetuti</div></article>
+          <article class="procedure-card accent-teal"><span class="card-index">02 · ALGEBRA</span><h3>Fratti semplici</h3><p>Scrivere la parte propria come somma di termini associati ai fattori del denominatore e determinare i coefficienti mediante identità di polinomi o sostituzione di valori opportuni.</p><div class="card-tag">una frazione per ciascun fattore</div></article>
+          <article class="procedure-card accent-violet"><span class="card-index">03 · PRIMITIVE</span><h3>Integrazione degli addendi</h3><p>Integrare separatamente i termini ottenuti: logaritmi per i fattori lineari, potenze negative per i fattori lineari ripetuti, arcotangente per i quadratici irriducibili.</p><div class="card-tag">somma delle primitive + C</div></article>
+        </div>
+      </section>
+
+      <section class="section-shell division-section" id="divisione" aria-labelledby="divisione-title">
+        <div class="section-heading">
+          <div><p class="kicker">Fase 00</p><h2 id="divisione-title">Lo schema della divisione.</h2></div>
+          <p class="heading-note">La divisione separa la parte polinomiale dalla frazione propria, che è l’oggetto della scomposizione successiva.</p>
+        </div>
+        <div class="division-board">
+          <div class="division-board-lead"><p>Per <span class="math">deg N &gt; deg D</span> si esegue la divisione euclidea:</p><div class="display-equation"><span class="math">N(x)=Q(x)D(x)+R(x)</span><small><span class="math">deg R&lt;deg D</span></small></div><p>Il quoziente viene sottratto progressivamente al numeratore; il procedimento termina quando il resto ha grado minore del denominatore.</p></div>
+          <div class="division-diagram-wrap">
+            <svg class="division-diagram" viewBox="0 0 760 390" role="img" aria-labelledby="division-diagram-title division-diagram-desc">
+              <title id="division-diagram-title">Schema generale della divisione tra polinomi</title>
+              <desc id="division-diagram-desc">Il dividendo, cioè il numeratore, è a sinistra; il divisore, cioè il denominatore, è sopra il quoziente a destra; il resto è sotto la linea a sinistra.</desc>
+              <line x1="385" y1="56" x2="385" y2="332" class="division-structure" />
+              <line x1="105" y1="164" x2="680" y2="164" class="division-structure" />
+              <text x="225" y="108" text-anchor="middle" class="division-main-label division-dividend-label">DIVIDENDO</text>
+              <text x="225" y="127" text-anchor="middle" class="division-sub-label division-dividend-label">numeratore · N(x)</text>
+              <text x="527" y="108" text-anchor="middle" class="division-main-label division-divisor-label">DIVISORE</text>
+              <text x="527" y="127" text-anchor="middle" class="division-sub-label division-divisor-label">denominatore · D(x)</text>
+              <text x="527" y="215" text-anchor="middle" class="division-main-label division-quotient-label">QUOZIENTE</text>
+              <text x="527" y="234" text-anchor="middle" class="division-sub-label division-quotient-label">Q(x)</text>
+              <text x="260" y="205" text-anchor="middle" class="division-dots">⋯</text>
+              <text x="231" y="277" text-anchor="middle" class="division-main-label division-remainder-label">RESTO</text>
+              <text x="231" y="296" text-anchor="middle" class="division-sub-label division-remainder-label">R(x)</text>
+            </svg>
+          </div>
+          <div class="division-board-footer"><span class="card-index">IDENTITÀ DELLA DIVISIONE</span><span class="math">N(x)=Q(x)D(x)+R(x)</span><span class="math">deg R&lt;deg D</span></div>
+        </div>
+      </section>
+
+      <section class="section-shell walkthrough-section" id="esempio" aria-labelledby="esempio-title">
+        <div class="section-heading">
+          <div><p class="kicker">Esempio completo</p><h2 id="esempio-title">Una trasformazione alla volta.</h2></div>
+          <p class="heading-note">Selezionare le fasi per seguire l’integrale di una funzione razionale dall’espressione iniziale alla primitiva.</p>
+        </div>
+        <div class="rational-walkthrough">
+          <div class="walkthrough-controls">
+            <p class="mini-label">Integrale guida</p>
+            <div class="walk-function"><strong>∫ <span class="frac"><span class="frac-num">x²+2x+3</span><span class="frac-den">x²−x−2</span></span> dx</strong><span>Il numeratore ha grado uguale al denominatore dopo la divisione.</span></div>
+            <p class="mini-label">Fasi</p>
+            <div class="rational-steps" role="group" aria-label="Fasi dell'esempio di integrazione">
+              <button class="rational-step is-active" type="button" data-example-stage="0" aria-pressed="true"><span>00</span><strong>Divisione</strong><small>riduzione</small></button>
+              <button class="rational-step" type="button" data-example-stage="1" aria-pressed="false"><span>01</span><strong>Fattorizzazione</strong><small>denominatore</small></button>
+              <button class="rational-step" type="button" data-example-stage="2" aria-pressed="false"><span>02</span><strong>Fratti semplici</strong><small>coefficienti</small></button>
+              <button class="rational-step" type="button" data-example-stage="3" aria-pressed="false"><span>03</span><strong>Integrazione</strong><small>primitiva</small></button>
+            </div>
+            <div class="walk-status" aria-live="polite"><span class="mini-label">Fase selezionata</span><strong id="example-stage-title">Divisione</strong><p id="example-stage-note">Separare il termine polinomiale dalla parte propria.</p></div>
+          </div>
+          <div class="walkthrough-content">
+            <div class="example-equation" id="example-equation">∫ <span class="frac"><span class="frac-num">x²+2x+3</span><span class="frac-den">x²−x−2</span></span> dx</div>
+            <div class="example-detail" id="example-detail"><p>Poiché i gradi coincidono, la divisione produce:</p><div class="detail-equation"><span class="frac"><span class="frac-num">x²+2x+3</span><span class="frac-den">x²−x−2</span></span> = 1 + <span class="frac"><span class="frac-num">3x+5</span><span class="frac-den">x²−x−2</span></span></div><p>Si integra quindi il termine costante e si conserva una frazione propria.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell decomposition-section" id="fratti" aria-labelledby="fratti-title">
+        <div class="section-heading">
+          <div><p class="kicker">Fase 01–02</p><h2 id="fratti-title">Fattori e fratti semplici.</h2></div>
+          <p class="heading-note">La forma della scomposizione è determinata dalla fattorizzazione reale del denominatore e dalla molteplicità dei suoi fattori.</p>
+        </div>
+        <div class="decomposition-grid">
+          <article class="decomposition-card accent-red"><span class="card-index">A · LINEARI DISTINTI</span><h3>Fattori semplici</h3><p>Se <span class="math">D(x)=∏(x−a<sub>i</sub>)</span> con radici distinte:</p><div class="formula-box"><span class="math"><span class="frac"><span class="frac-num">R</span><span class="frac-den">D</span></span> = Σ <span class="frac"><span class="frac-num">A<sub>i</sub></span><span class="frac-den">x−a<sub>i</sub></span></span></span></div><small>Un coefficiente per ciascun fattore lineare.</small></article>
+          <article class="decomposition-card accent-gold"><span class="card-index">B · LINEARE RIPETUTO</span><h3>Molteplicità</h3><p>Se compare <span class="math">(x−a)<sup>m</sup></span>, occorre inserire tutte le potenze:</p><div class="formula-box"><span class="math">Σ<sub>k=1</sub><sup>m</sup> <span class="frac"><span class="frac-num">A<sub>k</sub></span><span class="frac-den">(x−a)<sup>k</sup></span></span></span></div><small>Non omettere i termini intermedi.</small></article>
+          <article class="decomposition-card accent-teal"><span class="card-index">C · QUADRATICO IRRIDUCIBILE</span><h3>Numeratore lineare</h3><p>Per <span class="math">q(x)=x²+bx+c</span> con <span class="math">Δ&lt;0</span>:</p><div class="formula-box"><span class="math">Σ <span class="frac"><span class="frac-num">A<sub>k</sub>x+B<sub>k</sub></span><span class="frac-den">q(x)<sup>k</sup></span></span></span></div><small>Il numeratore ha grado inferiore a quello di <span class="math">q</span>.</small></article>
+        </div>
+        <div class="coefficient-strip"><span class="card-index">DETERMINAZIONE DEI COEFFICIENTI</span><p>Dopo aver scritto l’identità di polinomi, uguagliare i coefficienti oppure sostituire valori di <span class="math">x</span> che annullano opportunamente i fattori.</p></div>
+      </section>
+
+      <section class="section-shell integration-section" id="integrazione" aria-labelledby="integrazione-title">
+        <div class="section-heading">
+          <div><p class="kicker">Fase 03</p><h2 id="integrazione-title">Integrare gli addendi.</h2></div>
+          <p class="heading-note">Le formule elementari si applicano dopo la scomposizione; il termine costante di integrazione si aggiunge una sola volta.</p>
+        </div>
+        <div class="formula-grid">
+          <article class="formula-card"><span class="card-index">FATTORE LINEARE</span><h3>Logaritmo</h3><div class="formula-box"><span class="math">∫ <span class="frac"><span class="frac-num">dx</span><span class="frac-den">x−a</span></span> = ln|x−a| + C</span></div></article>
+          <article class="formula-card"><span class="card-index">POTENZA NEGATIVA</span><h3>Fattore ripetuto</h3><div class="formula-box"><span class="math">∫ <span class="frac"><span class="frac-num">dx</span><span class="frac-den">(x−a)<sup>n</sup></span></span> = −<span class="frac"><span class="frac-num">1</span><span class="frac-den">(n−1)(x−a)<sup>n−1</sup></span></span> + C</span></div><small><span class="math">n≠1</span></small></article>
+          <article class="formula-card"><span class="card-index">QUADRATICO</span><h3>Arcotangente</h3><div class="formula-box"><span class="math">∫ <span class="frac"><span class="frac-num">dx</span><span class="frac-den">x²+a²</span></span> = <span class="frac"><span class="frac-num">1</span><span class="frac-den">a</span></span> arctan(<span class="frac"><span class="frac-num">x</span><span class="frac-den">a</span></span>) + C</span></div><small><span class="math">a&gt;0</span></small></article>
+          <article class="formula-card formula-wide"><span class="card-index">NUMERATORE LINEARE SU QUADRATICO</span><h3>Separare derivata e resto</h3><p>Scrivere <span class="math">Ax+B=α(2x+b)+β</span>, con <span class="math">α=<span class="frac"><span class="frac-num">A</span><span class="frac-den">2</span></span></span> e <span class="math">β=B−<span class="frac"><span class="frac-num">Ab</span><span class="frac-den">2</span></span></span>. Il primo termine conduce a un logaritmo; il secondo a un’arcotangente dopo il completamento del quadrato.</p></article>
+        </div>
+      </section>
+
+      <section class="section-shell quiz-section" id="verifica" aria-labelledby="verifica-title">
+        <div class="section-heading"><div><p class="kicker">Controllo della procedura</p><h2 id="verifica-title">Riconoscere la forma corretta.</h2></div><p class="heading-note">Le domande verificano quale trasformazione algebrica precede l’integrazione.</p></div>
+        <div class="quiz-grid rational-quiz-grid">
+          <article class="quiz-card" data-answer="a" data-explanation="Quando deg N è maggiore di deg D, la divisione riduce l’integranda a un polinomio più una frazione propria."><span class="quiz-number">01</span><h3>Divisione</h3><p>Quando si applica la divisione preliminare?</p><div class="quiz-options"><button type="button" data-choice="a">A · deg N &gt; deg D</button><button type="button" data-choice="b">B · deg N &lt; deg D</button><button type="button" data-choice="c">C · sempre dopo l’integrazione</button></div><p class="quiz-feedback" aria-live="polite"></p></article>
+          <article class="quiz-card" data-answer="c" data-explanation="Un fattore quadratico è irriducibile su R quando il suo discriminante è negativo."><span class="quiz-number">02</span><h3>Fattore quadratico</h3><p>Quando <span class="math">x²+bx+c</span> è irriducibile su <span class="math">ℝ</span>?</p><div class="quiz-options"><button type="button" data-choice="a">A · Δ &gt; 0</button><button type="button" data-choice="b">B · Δ = 0</button><button type="button" data-choice="c">C · Δ &lt; 0</button></div><p class="quiz-feedback" aria-live="polite"></p></article>
+          <article class="quiz-card" data-answer="b" data-explanation="Un fattore lineare ripetuto richiede un termine per ogni potenza da 1 fino alla molteplicità m."><span class="quiz-number">03</span><h3>Molteplicità</h3><p>Per <span class="math">(x−a)<sup>3</sup></span> quali termini compaiono?</p><div class="quiz-options"><button type="button" data-choice="a">A · Solo <span class="frac"><span class="frac-num">A</span><span class="frac-den">(x−a)<sup>3</sup></span></span></button><button type="button" data-choice="b">B · <span class="frac"><span class="frac-num">A₁</span><span class="frac-den">x−a</span></span> + <span class="frac"><span class="frac-num">A₂</span><span class="frac-den">(x−a)²</span></span> + <span class="frac"><span class="frac-num">A₃</span><span class="frac-den">(x−a)³</span></span></button><button type="button" data-choice="c">C · Un numeratore quadratico</button></div><p class="quiz-feedback" aria-live="polite"></p></article>
+          <article class="quiz-card" data-answer="a" data-explanation="L’identità di polinomi si ottiene moltiplicando per il denominatore comune e poi confrontando coefficienti o valori convenienti."><span class="quiz-number">04</span><h3>Coefficienti</h3><p>Come si determinano i coefficienti dei fratti?</p><div class="quiz-options"><button type="button" data-choice="a">A · Identità di polinomi e sostituzioni</button><button type="button" data-choice="b">B · Solo con un limite</button><button type="button" data-choice="c">C · Integrando prima i coefficienti</button></div><p class="quiz-feedback" aria-live="polite"></p></article>
+          <article class="quiz-card" data-answer="c" data-explanation="Il termine 1/(x−a) produce ln|x−a|; il valore assoluto è necessario sul dominio della primitiva."><span class="quiz-number">05</span><h3>Termine lineare</h3><p>Qual è una primitiva di <span class="frac"><span class="frac-num">1</span><span class="frac-den">x−a</span></span>?</p><div class="quiz-options"><button type="button" data-choice="a">A · <span class="frac"><span class="frac-num">1</span><span class="frac-den">(x−a)²</span></span></button><button type="button" data-choice="b">B · arctan(x−a)</button><button type="button" data-choice="c">C · ln|x−a|</button></div><p class="quiz-feedback" aria-live="polite"></p></article>
+          <article class="quiz-card" data-answer="b" data-explanation="Dopo il completamento del quadrato, il termine residuo è proporzionale a 1/((x−h)²+k), che integra in arctan."><span class="quiz-number">06</span><h3>Quadratico irriducibile</h3><p>Quale funzione compare integrando un residuo quadratico?</p><div class="quiz-options"><button type="button" data-choice="a">A · Solo un logaritmo</button><button type="button" data-choice="b">B · Un’arcotangente</button><button type="button" data-choice="c">C · Un esponenziale</button></div><p class="quiz-feedback" aria-live="polite"></p></article>
+        </div>
+      </section>
+
+      <section class="section-shell closing-section"><div class="closing-card"><div><p class="kicker">Sintesi operativa</p><h2>Ridurre, scomporre, integrare.</h2></div><div class="closing-list"><span><b>00</b> Dividere quando il numeratore non ha grado minore del denominatore.</span><span><b>01</b> Fattorizzare il denominatore reale.</span><span><b>02</b> Determinare i coefficienti dei fratti semplici.</span><span><b>03</b> Integrare ogni addendo e raccogliere la costante arbitraria.</span></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="footer-inner"><span>Analisi 1 · Esercitazioni</span><span>Materiale didattico · Sapienza Università di Roma</span><a href="#top">torna su ↑</a></div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>

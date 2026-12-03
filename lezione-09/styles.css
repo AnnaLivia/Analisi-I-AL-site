@@ -1,0 +1,128 @@
+.lesson-09-page {
+  --rational-red: #822433;
+  --rational-gold: #b99345;
+  --rational-teal: #326772;
+  --rational-violet: #6e5c83;
+}
+
+.rational-equation { flex-direction: column; gap: .55rem; text-align: center; font-size: clamp(1.45rem, 3vw, 2.85rem); line-height: 1.2; }
+.rational-equation > span:first-child { color: rgba(255,255,255,.86); }
+.rational-equation > span:last-child { color: #e4c674; font-size: .55em; }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; align-items: stretch; margin: 0 .12em; line-height: 1.05; text-align: center; font-style: normal; }
+.frac-num { padding: 0 .22em .12em; border-bottom: 1px solid currentColor; }
+.frac-den { padding: .12em .22em 0; }
+.math.frac { font-style: normal; }
+.rational-equation .frac { color: rgba(255,255,255,.86); }
+
+.procedure-section,
+.division-section,
+.walkthrough-section,
+.decomposition-section,
+.integration-section,
+.quiz-section { border-top: 1px solid var(--line); }
+
+.procedure-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--line); }
+.procedure-card { min-height: 285px; padding: 1.35rem; background: var(--card); border-top: 4px solid var(--rational-red); }
+.procedure-card.accent-gold { border-top-color: var(--rational-gold); }
+.procedure-card.accent-teal { border-top-color: var(--rational-teal); }
+.procedure-card.accent-violet { border-top-color: var(--rational-violet); }
+.procedure-card h3 { margin: 1.7rem 0 .65rem; font: 1.48rem var(--serif); }
+.procedure-card p { min-height: 112px; color: var(--ink-soft); font-size: .86rem; line-height: 1.55; }
+.procedure-card .card-tag { padding-top: .8rem; border-top: 1px solid var(--line); color: var(--ink); font-size: .68rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+
+.division-board { display: grid; grid-template-columns: .9fr 1.1fr; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+.division-board-lead { padding: 1.4rem 1.55rem 1.1rem; border-right: 1px solid var(--line); }
+.division-board-lead p { max-width: 760px; color: var(--ink-soft); line-height: 1.55; }
+.display-equation { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: .65rem; margin: 1rem 0; padding: .95rem; color: var(--rational-red); border-left: 3px solid var(--rational-red); background: #f8f1f2; font-size: clamp(1.15rem, 2.2vw, 1.65rem); }
+.display-equation small { color: var(--ink-soft); font-size: .74rem; }
+.display-equation.pale { color: var(--rational-teal); border-left-color: var(--rational-teal); background: #f1f6f5; }
+.small-note { margin-bottom: 0; font-size: .78rem; }
+.division-diagram-wrap { display: flex; align-items: center; padding: .8rem clamp(.7rem, 2vw, 1.4rem); background: var(--card); border-left: 1px solid var(--line); }
+.division-diagram { display: block; width: 100%; height: auto; }
+.division-diagram text { font-family: var(--serif); fill: var(--ink); }
+.division-diagram .division-structure { stroke: var(--ink); stroke-width: 4; stroke-linecap: round; }
+.division-diagram .division-main-label { font-family: var(--sans); font-size: 18px; font-weight: 900; letter-spacing: 1.2px; fill: var(--ink); }
+.division-diagram .division-sub-label { font-family: var(--sans); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+.division-diagram .division-dividend-label { fill: var(--rational-red); }
+.division-diagram .division-divisor-label { fill: var(--rational-teal); }
+.division-diagram .division-quotient-label { fill: var(--rational-gold); }
+.division-diagram .division-remainder-label { fill: var(--rational-violet); }
+.division-diagram .division-dots { font-size: 31px; font-weight: 700; }
+.division-diagram .division-label { font-family: var(--sans); font-size: 13px; font-weight: 800; letter-spacing: 1.4px; fill: var(--rational-red); }
+.division-diagram .division-expression { font-size: 27px; }
+.division-diagram .division-teal { fill: var(--rational-teal); }
+.division-diagram .division-gold { fill: var(--rational-gold); }
+.division-diagram .division-rule { stroke: var(--rational-red); stroke-width: 3; }
+.division-diagram .division-stroke { stroke: var(--ink); stroke-width: 2; }
+.division-diagram .division-bracket { fill: none; stroke: var(--rational-red); stroke-width: 3; }
+.division-diagram .division-subtraction { font-size: 22px; fill: var(--ink-soft); }
+.division-board-footer { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: .7rem 1.6rem; padding: .85rem 1.55rem; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .82rem; }
+.division-board-footer .card-index { margin-right: auto; }
+
+.rational-walkthrough { display: grid; grid-template-columns: 275px minmax(0, 1fr); min-height: 420px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+.walkthrough-controls { display: flex; flex-direction: column; gap: .85rem; padding: 1.25rem; border-right: 1px solid var(--line); background: #f0eeea; }
+.walkthrough-controls > .mini-label { margin: 0; color: var(--rational-red); }
+.walk-function { display: grid; gap: .35rem; padding: .85rem .9rem; border-left: 3px solid var(--rational-gold); background: #faf7ef; }
+.walk-function strong { color: var(--rational-red); font: 1.08rem var(--serif); }
+.walk-function span { color: var(--ink-soft); font-size: .72rem; line-height: 1.42; }
+.rational-steps { display: grid; gap: .45rem; }
+.rational-step { display: grid; grid-template-columns: auto 1fr; column-gap: .7rem; align-items: center; padding: .65rem .7rem; text-align: left; color: var(--ink); border: 1px solid var(--line); border-radius: 10px; background: transparent; cursor: pointer; }
+.rational-step:hover, .rational-step:focus-visible { border-color: var(--rational-red); }
+.rational-step.is-active { color: white; border-color: var(--rational-red); background: var(--rational-red); }
+.rational-step > span { grid-row: span 2; color: var(--rational-red); font-size: .68rem; font-weight: 800; letter-spacing: .08em; }
+.rational-step.is-active > span { color: #e4c674; }
+.rational-step strong { font: 1rem var(--serif); line-height: 1.1; }
+.rational-step small { margin-top: .16rem; color: var(--ink-soft); font-size: .68rem; }
+.rational-step.is-active small { color: rgba(255,255,255,.72); }
+.walk-status { display: grid; gap: .3rem; margin-top: auto; padding: .9rem; border-left: 3px solid var(--rational-teal); background: #f4f8f7; }
+.walk-status .mini-label { color: var(--rational-teal); font-size: .62rem; }
+.walk-status strong { color: var(--ink); font: 1.17rem var(--serif); }
+.walk-status p { margin: 0; color: var(--ink-soft); font-size: .76rem; line-height: 1.45; }
+.walkthrough-content { display: flex; flex-direction: column; justify-content: center; gap: 1.2rem; min-width: 0; padding: 2rem clamp(1.4rem, 4vw, 3.5rem); }
+.example-equation { padding: 1.1rem 1.2rem; color: var(--rational-red); border-left: 4px solid var(--rational-red); background: #f8f1f2; font: clamp(1.35rem, 3vw, 2rem) var(--serif); }
+.example-detail { color: var(--ink-soft); font-size: .94rem; line-height: 1.6; }
+.example-detail p { margin-bottom: .85rem; }
+.example-detail p:last-child { margin-bottom: 0; }
+.detail-equation { margin: 1rem 0; padding: 1rem; color: var(--ink); border: 1px solid var(--line); background: #faf9f7; font: 1.2rem var(--serif); text-align: center; }
+
+.decomposition-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--line); }
+.decomposition-card { min-height: 260px; padding: 1.35rem; background: var(--card); border-top: 4px solid var(--rational-red); }
+.decomposition-card.accent-gold { border-top-color: var(--rational-gold); }
+.decomposition-card.accent-teal { border-top-color: var(--rational-teal); }
+.decomposition-card h3 { margin: 1.6rem 0 .6rem; font: 1.45rem var(--serif); }
+.decomposition-card p { min-height: 58px; color: var(--ink-soft); font-size: .86rem; line-height: 1.5; }
+.decomposition-card small { color: var(--ink-soft); font-size: .72rem; }
+.formula-box { margin: .85rem 0; padding: .9rem .75rem; color: var(--rational-red); border-left: 3px solid var(--rational-gold); background: #faf7ef; text-align: center; font-size: 1.12rem; }
+.coefficient-strip { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: center; margin-top: 1.2rem; padding: 1rem 1.2rem; border-left: 3px solid var(--rational-gold); background: #faf7ef; }
+.coefficient-strip p { margin: 0; color: var(--ink-soft); font-size: .88rem; line-height: 1.5; }
+
+.formula-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.formula-card { min-height: 205px; padding: 1.35rem; border: 1px solid var(--line); border-top: 4px solid var(--rational-red); border-radius: var(--radius); background: var(--card); }
+.formula-card:nth-child(2) { border-top-color: var(--rational-gold); }
+.formula-card:nth-child(3) { border-top-color: var(--rational-teal); }
+.formula-card h3 { margin: 1.45rem 0 .6rem; font: 1.4rem var(--serif); }
+.formula-card small { color: var(--ink-soft); font-size: .74rem; }
+.formula-wide { grid-column: 1 / -1; min-height: 0; border-top-color: var(--rational-violet) !important; }
+.formula-wide p { margin: .8rem 0 0; color: var(--ink-soft); font-size: .88rem; line-height: 1.55; }
+
+.rational-quiz-grid { grid-template-columns: repeat(3, 1fr); }
+.rational-quiz-grid .quiz-card { min-height: 340px; }
+
+@media (max-width: 950px) {
+  .procedure-grid { grid-template-columns: repeat(2, 1fr); }
+  .division-board { display: block; }
+  .division-board-lead { border-right: 0; }
+  .division-diagram-wrap { border-top: 1px solid var(--line); border-left: 0; }
+  .rational-walkthrough { grid-template-columns: 1fr; }
+  .walkthrough-controls { border-right: 0; border-bottom: 1px solid var(--line); }
+  .rational-steps { grid-template-columns: repeat(2, 1fr); }
+  .walk-status { margin-top: .25rem; }
+  .rational-quiz-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .procedure-grid, .decomposition-grid, .formula-grid, .rational-quiz-grid { grid-template-columns: 1fr; }
+  .rational-steps { grid-template-columns: 1fr; }
+  .coefficient-strip { grid-template-columns: 1fr; }
+  .formula-wide { grid-column: auto; }
+}
