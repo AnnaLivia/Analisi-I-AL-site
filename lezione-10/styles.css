@@ -1,0 +1,138 @@
+.lesson-10-page {
+  --edo-red: #822433;
+  --edo-gold: #b99345;
+  --edo-teal: #326772;
+  --edo-violet: #6e5c83;
+  --edo-blue: #435b7a;
+}
+
+.edo-hero-card { transform: rotate(-1deg); }
+.edo-hero-equation { flex-direction: column; gap: .75rem; min-height: 220px; text-align: center; font-size: clamp(1.45rem, 3.2vw, 2.8rem); line-height: 1.2; }
+.edo-hero-equation > span:first-child { color: rgba(255,255,255,.9); }
+.edo-hero-equation > span:last-child { color: #e4c674; }
+.edo-hero-equation .equation-arrow { color: rgba(255,255,255,.35); font-family: var(--sans); font-size: .75em; }
+
+.edo-definitions,
+.edo-classification-section,
+.edo-lab-section,
+.edo-method-section,
+.edo-quiz-section { border-top: 1px solid var(--line); }
+
+.edo-theory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--line); }
+.edo-theory-card { min-height: 285px; padding: 1.4rem; background: var(--card); border-top: 4px solid var(--edo-red); }
+.edo-theory-card.accent-gold { border-top-color: var(--edo-gold); }
+.edo-theory-card.accent-teal { border-top-color: var(--edo-teal); }
+.edo-theory-card.accent-violet { border-top-color: var(--edo-violet); }
+.edo-theory-card h3 { margin: 1.9rem 0 .7rem; font: 1.45rem var(--serif); line-height: 1.08; }
+.edo-theory-card p { min-height: 115px; color: var(--ink-soft); font-size: .87rem; line-height: 1.55; }
+.edo-theory-card .card-tag { font-size: .67rem; }
+
+.edo-classification { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+.edo-topic-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; border-bottom: 1px solid var(--line); background: var(--line); }
+.edo-topic-tab { min-height: 60px; padding: .8rem 1rem; text-align: left; color: var(--ink-soft); border: 0; background: var(--card); font-size: .78rem; font-weight: 800; cursor: pointer; }
+.edo-topic-tab:hover, .edo-topic-tab:focus-visible { color: var(--edo-red); }
+.edo-topic-tab.is-active { color: white; background: var(--edo-red); }
+.edo-topic-panel { display: grid; grid-template-columns: .9fr 1.1fr; gap: 2rem; padding: 2rem clamp(1.2rem, 4vw, 3.5rem); }
+.edo-topic-copy h3 { margin: .8rem 0 .7rem; font: clamp(1.7rem, 3vw, 2.55rem) var(--serif); line-height: 1.02; }
+.edo-topic-copy p { max-width: 470px; margin: 0; color: var(--ink-soft); font-size: .93rem; line-height: 1.6; }
+.edo-topic-method { display: flex; flex-direction: column; justify-content: center; gap: 1rem; }
+.edo-topic-formula { padding: 1.15rem 1.25rem; color: var(--edo-red); border-left: 4px solid var(--edo-gold); background: #faf7ef; text-align: center; font-size: clamp(1.1rem, 2.2vw, 1.55rem); }
+.edo-system { display: inline-flex; flex-direction: column; gap: .25rem; text-align: left; }
+.edo-topic-method ol { display: grid; gap: .55rem; margin: 0; padding-left: 1.35rem; color: var(--ink-soft); font-size: .86rem; line-height: 1.55; }
+.edo-topic-method li::marker { color: var(--edo-red); font-weight: 800; }
+.fraction { display: inline-flex; flex-direction: column; align-items: stretch; vertical-align: middle; margin: 0 .12em; text-align: center; line-height: 1.05; font-style: normal; }
+.fraction > span:first-child { padding: 0 .24em .12em; border-bottom: 1px solid currentColor; }
+.fraction > span:last-child { padding: .12em .24em 0; }
+
+.edo-lab { display: grid; grid-template-columns: 280px minmax(0, 1fr); min-height: 585px; overflow: hidden; }
+.edo-lab-controls { display: flex; flex-direction: column; gap: 1.1rem; padding: 1.4rem; border-right: 1px solid var(--line); background: #f0eeea; }
+.edo-lab-controls > .mini-label { margin: 0; color: var(--edo-red); }
+.edo-equation-box { display: grid; gap: .22rem; padding: .9rem; border-left: 3px solid var(--edo-gold); background: #faf7ef; }
+.edo-equation-box span { color: var(--ink-soft); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
+.edo-equation-box strong { color: var(--edo-red); font-size: 1.26rem; font-weight: 400; }
+.edo-control-note { margin: 0; color: var(--ink-soft); font-size: .77rem; line-height: 1.5; }
+.edo-lab-panel { min-width: 0; display: flex; flex-direction: column; padding: 1.2rem; }
+.edo-graph-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; min-height: 36px; font-size: .76rem; }
+.edo-field-line { border-color: #9da8ad; border-top-style: dashed; }
+.edo-solution-line { border-color: var(--edo-red); border-top-width: 3px; }
+.edo-graph-toolbar .formula-display { margin-left: auto; color: var(--edo-red); font-size: 1.06rem; }
+.edo-canvas-wrap { position: relative; flex: 1; min-height: 450px; margin-top: .7rem; border: 1px solid var(--line); border-radius: 12px; background: #fcfcfb; }
+#edo-canvas { display: block; width: 100%; height: 100%; }
+.edo-control-note .math, .edo-example-function .math { font-style: italic; }
+.edo-lab-facts { display: flex; flex-wrap: wrap; gap: 1.5rem; padding: 1rem 1.4rem 0; color: var(--ink-soft); font-size: .79rem; }
+.edo-lab-facts span { display: inline-flex; align-items: center; gap: .4rem; }
+.edo-lab-facts b { color: var(--ink); }
+.fact-dot { width: 7px; height: 7px; border-radius: 50%; }
+.dot-red { background: var(--edo-red); }
+.dot-gold { background: var(--edo-gold); }
+.dot-teal { background: var(--edo-teal); }
+
+.edo-procedure-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--line); }
+.edo-procedure-card { min-height: 250px; padding: 1.35rem; background: var(--card); border-top: 4px solid var(--edo-red); }
+.edo-procedure-card.accent-gold { border-top-color: var(--edo-gold); }
+.edo-procedure-card.accent-teal { border-top-color: var(--edo-teal); }
+.edo-procedure-card.accent-violet { border-top-color: var(--edo-violet); }
+.edo-procedure-card h3 { margin: 1.7rem 0 .65rem; font: 1.42rem var(--serif); }
+.edo-procedure-card p { color: var(--ink-soft); font-size: .86rem; line-height: 1.55; }
+
+.edo-example { display: grid; grid-template-columns: 275px minmax(0, 1fr); min-height: 400px; margin-top: 1.5rem; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); box-shadow: var(--shadow); }
+.edo-example-controls { display: flex; flex-direction: column; gap: .85rem; padding: 1.25rem; border-right: 1px solid var(--line); background: #f0eeea; }
+.edo-example-controls > .mini-label { margin: 0; color: var(--edo-red); }
+.edo-example-function { display: grid; gap: .35rem; padding: .85rem .9rem; border-left: 3px solid var(--edo-gold); background: #faf7ef; }
+.edo-example-function strong { color: var(--edo-red); font: 1.08rem var(--serif); }
+.edo-example-function span { color: var(--ink-soft); font-size: .72rem; line-height: 1.42; }
+.edo-example-steps { display: grid; gap: .45rem; }
+.edo-example-step { display: grid; grid-template-columns: auto 1fr; column-gap: .7rem; align-items: center; padding: .65rem .7rem; text-align: left; color: var(--ink); border: 1px solid var(--line); border-radius: 10px; background: transparent; cursor: pointer; }
+.edo-example-step:hover, .edo-example-step:focus-visible { border-color: var(--edo-red); }
+.edo-example-step.is-active { color: white; border-color: var(--edo-red); background: var(--edo-red); }
+.edo-example-step > span { grid-row: span 2; color: var(--edo-red); font-size: .68rem; font-weight: 800; letter-spacing: .08em; }
+.edo-example-step.is-active > span { color: #e4c674; }
+.edo-example-step strong { font: 1rem var(--serif); line-height: 1.1; }
+.edo-example-step small { margin-top: .16rem; color: var(--ink-soft); font-size: .68rem; }
+.edo-example-step.is-active small { color: rgba(255,255,255,.72); }
+.edo-example-status { display: grid; gap: .3rem; margin-top: auto; padding: .9rem; border-left: 3px solid var(--edo-teal); background: #f4f8f7; }
+.edo-example-status .mini-label { color: var(--edo-teal); font-size: .62rem; }
+.edo-example-status strong { color: var(--ink); font: 1.12rem var(--serif); }
+.edo-example-status p { margin: 0; color: var(--ink-soft); font-size: .76rem; line-height: 1.45; }
+.edo-example-content { display: flex; flex-direction: column; justify-content: center; gap: 1rem; min-width: 0; padding: 2rem clamp(1.4rem, 4vw, 3.5rem); }
+.edo-example-content h3 { margin: 0; font: clamp(1.6rem, 3vw, 2.4rem) var(--serif); line-height: 1.05; }
+.edo-example-equation { padding: 1rem 1.15rem; color: var(--edo-red); border-left: 4px solid var(--edo-red); background: #f8f1f2; font: clamp(1.35rem, 3vw, 2.1rem) var(--serif); }
+.edo-example-detail { color: var(--ink-soft); font-size: .93rem; line-height: 1.6; }
+.edo-example-detail p { margin: 0; }
+
+.edo-quiz-grid { grid-template-columns: repeat(3, 1fr); }
+.edo-quiz-grid .quiz-card { min-height: 340px; }
+
+@media (max-width: 980px) {
+  .edo-theory-grid, .edo-procedure-grid { grid-template-columns: repeat(2, 1fr); }
+  .edo-topic-panel { grid-template-columns: 1fr; gap: 1.4rem; }
+  .edo-lab { grid-template-columns: 1fr; }
+  .edo-lab-controls { display: grid; grid-template-columns: 1fr 1fr; border-right: 0; border-bottom: 1px solid var(--line); }
+  .edo-lab-controls > .mini-label, .edo-lab-controls > .edo-control-note { grid-column: 1 / -1; }
+  .edo-lab-controls .reset-button { margin-top: 0; }
+  .edo-example { grid-template-columns: 1fr; }
+  .edo-example-controls { border-right: 0; border-bottom: 1px solid var(--line); }
+  .edo-example-steps { grid-template-columns: repeat(2, 1fr); }
+  .edo-example-status { margin-top: .25rem; }
+  .edo-quiz-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .edo-theory-grid, .edo-procedure-grid, .edo-quiz-grid { grid-template-columns: 1fr; }
+  .edo-topic-tabs { grid-template-columns: 1fr 1fr; }
+  .edo-topic-tab { min-height: 52px; }
+  .edo-lab-controls { grid-template-columns: 1fr; }
+  .edo-lab-controls > .mini-label, .edo-lab-controls > .edo-control-note { grid-column: auto; }
+  .edo-canvas-wrap { min-height: 350px; }
+  .edo-example-steps { grid-template-columns: 1fr; }
+}
+
+.recap-hero { padding-bottom: clamp(3rem, 6vw, 5rem); }
+.recap-card { transform: rotate(1deg); }
+.recap-equation { min-height: 170px; }
+.recap-topics { grid-template-columns: repeat(3, 1fr); }
+
+@media (max-width: 620px) {
+  .recap-card { transform: none; }
+  .recap-topics { grid-template-columns: 1fr; }
+}
